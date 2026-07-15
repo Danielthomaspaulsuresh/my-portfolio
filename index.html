@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Thomas — Data Scientist</title>
+  <meta name="description" content="Portfolio of Daniel Thomas Paul Suresh — data science student & machine learning developer based in Darwin, NT." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ======= ANIMATED GRAIN / GLITCH BACKGROUND ======= -->
+  <canvas class="grain" id="grain" aria-hidden="true"></canvas>
+
+  <!-- ======= TRAILING CURSOR DOT ======= -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true">
+    <svg class="cursor-dot__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17L17 7" />
+      <path d="M9 7h8v8" />
+    </svg>
+  </div>
+
+  <!-- ======= FLOATING PILL NAV ======= -->
+  <header class="nav-pill" id="navPill">
+    <button class="nav-pill__trigger" id="navTrigger" aria-expanded="false" aria-controls="navMenu">
+      <img src="dannie.jpeg" alt="Daniel avatar" class="nav-pill__avatar" />
+      <span class="nav-pill__label">Available for work</span>
+      <span class="nav-pill__dot" aria-hidden="true"></span>
+    </button>
+    <nav class="nav-pill__menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-pill__cta">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__row reveal">
+        <div class="hero__left">
+          <p class="hero__eyebrow">Daniel Thomas</p>
+          <h1 class="hero__title">Data</h1>
+        </div>
+
+        <div class="hero__photo-wrap" id="heroPhotoWrap">
+          <div class="hero__traveler" id="travelCard">
+            <div class="travel-card__inner" id="travelInner">
+              <img src="dannie.jpeg" alt="Portrait of Daniel — front" class="travel-card__face travel-card__face--front" />
+              <!-- back face = the workspace image revealed mid-flip in the services section -->
+              <img src="dannie.jpeg" alt="Designer workspace" class="travel-card__face travel-card__face--back" />
+            </div>
+          </div>
+          <div class="hero__hand" id="heroHand" aria-hidden="true">
+            <span class="hero__hand-hi">Hi!</span>
+            <svg class="hero__hand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 11V6.5a1.5 1.5 0 0 0-3 0V11"/>
+              <path d="M15 10.5V4.8a1.5 1.5 0 0 0-3 0V10"/>
+              <path d="M12 10.2V3.5a1.5 1.5 0 0 0-3 0V11"/>
+              <path d="M9 11V5.5a1.5 1.5 0 0 0-3 0v8.6"/>
+              <path d="M6 14.1l-1.8-2a1.4 1.4 0 0 0-2.1 1.9l4 5.5A6.5 6.5 0 0 0 11.4 22h1.1a5.5 5.5 0 0 0 5.5-5.5V11"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <h1 class="hero__title">Scientist</h1>
+          <p class="hero__sub">I'm a Darwin-based data science student<br />and machine learning developer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SERVICES ======= -->
+  <section class="services section" id="services">
+    <div class="container services__grid">
+      <div class="services__content">
+        <h2 class="section-title reveal">What I Can Do For You</h2>
+        <p class="section-lead reveal">As a data science student, I turn raw data into insights and models that solve real problems and drive better decisions.</p>
+
+        <div class="accordion reveal" data-accordion>
+          <div class="accordion__item is-open">
+            <button class="accordion__head">
+              <h3>1. Machine Learning</h3>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__body">
+              <ul>
+                <li>Supervised &amp; deep learning models with Scikit-learn, TensorFlow and PyTorch</li>
+                <li>CNN, LSTM and CRNN architectures</li>
+                <li>Model evaluation, tuning and validation</li>
+                <li>Feature engineering and data preprocessing</li>
+              </ul>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head">
+              <h3>2. Data Analysis</h3>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__body">
+              <ul>
+                <li>Data cleaning and wrangling with Pandas &amp; NumPy</li>
+                <li>Statistical analysis, regression and hypothesis testing</li>
+                <li>Exploratory data analysis and reporting</li>
+                <li>SQL querying across MySQL, PostgreSQL and MongoDB</li>
+              </ul>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head">
+              <h3>3. Data Visualization</h3>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__body">
+              <ul>
+                <li>Charts and insights with Matplotlib, Seaborn &amp; Plotly</li>
+                <li>Interactive dashboards in Power BI and Tableau</li>
+                <li>Correlation heatmaps and pattern discovery</li>
+                <li>Clear data storytelling for stakeholders</li>
+              </ul>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head">
+              <h3>4. Engineering &amp; Tools</h3>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__body">
+              <ul>
+                <li>Python, R and SQL programming</li>
+                <li>REST API testing with Postman</li>
+                <li>Version control with Git &amp; GitHub</li>
+                <li>Jupyter Notebook, Anaconda and VS Code workflows</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="services__media">
+        <div class="services__slot" id="servicesSlot">
+          <!-- Static fallback shown when the travel effect is off (small screens) -->
+          <img src="dannie.jpeg" alt="Designer workspace" class="services__slot-fallback" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__content">
+        <h2 class="section-title reveal">About Me</h2>
+        <p class="section-lead reveal">Hi, I'm Daniel — a data science student at Charles Darwin University, passionate about machine learning and building meaningful, data-driven solutions. Moved across continents to pursue data science.</p>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <h3><span data-count="3">0</span>+</h3>
+            <p>Years of Coding</p>
+          </div>
+          <div class="stat">
+            <h3><span data-count="6">0</span></h3>
+            <p>Data &amp; ML Projects</p>
+          </div>
+          <div class="stat">
+            <h3><span data-count="20">0</span>+</h3>
+            <p>Tools &amp; Technologies</p>
+          </div>
+        </div>
+
+        <div class="about__contact reveal">
+          <div>
+            <p class="about__contact-label">Call Today :</p>
+            <a href="tel:+61416341513">+61 416 341 513</a>
+          </div>
+          <div>
+            <p class="about__contact-label">Email :</p>
+            <a href="mailto:danny2250197@gmail.com">danny2250197@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="socials reveal" aria-label="Social links">
+          <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.2h3.7l-8.1 9.3L24 22.8h-7.5l-5.9-7.7-6.7 7.7H.2l8.7-9.9L0 1.2h7.7l5.3 7 6-7zm-1.3 19.4h2L6.6 3.3h-2.2l13.2 17.3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.9.2 2.3.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.3.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.9-.4 2.3-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.3.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.9-.2-2.3-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.9.4-2.3.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.2-3.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+          </a>
+          <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.11.82-.26.82-.577 0-.285-.01-1.04-.016-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.082-.73.082-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23.957-.266 1.983-.4 3.003-.404 1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.24 2.873.118 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.804 5.625-5.476 5.92.43.372.814 1.103.814 2.222 0 1.606-.015 2.898-.015 3.293 0 .32.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+          </a>
+        </div>
+
+        <a href="#about" class="btn btn--outline reveal">My Story</a>
+      </div>
+
+      <div class="about__media">
+        <div class="about__slot" id="aboutSlot">
+          <!-- Static fallback shown when the travel effect is off (small screens) -->
+          <img src="dannie.jpeg" alt="Portrait of Daniel" class="about__slot-fallback" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= EXPERIENCE / INTERNSHIP ======= -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <p class="section-lead reveal">Where I've taken data skills beyond the classroom — hands-on work supporting real organisations and their goals.</p>
+
+      <div class="exp__list">
+        <article class="exp-card reveal">
+          <div class="exp-card__head">
+            <div>
+              <h3 class="exp-card__role">Data Entry Intern</h3>
+              <p class="exp-card__org">Purposetech.ai</p>
+              <p class="exp-card__meta">Remote · Internship · Data &amp; Research</p>
+            </div>
+            <span class="exp-card__date">Feb 2026 – May 2026</span>
+          </div>
+
+          <p class="exp-card__summary">Supported a purpose-driven technology team with the data groundwork behind their grant and funder outreach — turning scattered public information into clean, verified and actionable records that the wider team could rely on.</p>
+
+          <ul class="exp-card__points">
+            <li>Researched grant-making organisations and their key personnel across the sector, then compiled, cross-checked and finalised the <strong>Top 100 Funder Database</strong> in Excel — standardising fields and removing duplicates so the records stayed consistent and trustworthy.</li>
+            <li>Verified every entry against multiple credible sources, correcting outdated contact details and flagging gaps to keep the database accurate and ready for outreach.</li>
+            <li>Identified impact investors and built a segmented outreach contact list of nonprofits, funders and purpose-driven technology organisations to help target the right partners.</li>
+            <li>Researched foundation leaders and thought-leaders discussing <strong>AI in grantmaking</strong>, collecting, summarising and organising their insights into a structured reference the team could act on.</li>
+            <li>Worked independently to tight timelines, documenting my process so the data and findings could be handed over and reused with minimal onboarding.</li>
+          </ul>
+
+          <div class="exp-card__tags">
+            <span class="exp-tag">Excel</span>
+            <span class="exp-tag">Data Entry</span>
+            <span class="exp-tag">Data Verification</span>
+            <span class="exp-tag">Research</span>
+            <span class="exp-tag">Data Cleaning</span>
+            <span class="exp-tag">Outreach Lists</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FEATURED PROJECTS ======= -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <p class="section-lead reveal">These selected projects reflect my passion for blending strategy with creativity — solving real problems through thoughtful design and impactful storytelling.</p>
+    </div>
+
+    <div class="container projects__stack">
+      <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" class="project-card">
+        <img src="Epileptic%20Seizure%20Recognition.jpg" alt="Epileptic Seizure Recognition" />
+        <div class="project-card__overlay">
+          <span class="pill">Machine Learning</span>
+          <h2>Epileptic Seizure Recognition</h2>
+          <p>Built and tuned ML &amp; deep learning classifiers — Decision Tree, Random Forest, Naïve Bayes, MLP and LSTM — on 11,500 EEG samples, achieving 70% accuracy with an optimized MLP model.</p>
+        </div>
+      </a>
+      <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" class="project-card">
+        <img src="Screen%20Time%20and%20Well-Being%20Correlation.jpg" alt="Screen Time and Well-Being Correlation" />
+        <div class="project-card__overlay">
+          <span class="pill">Data Analysis</span>
+          <h2>Screen Time &amp; Well-Being</h2>
+          <p>Combined and cleaned three datasets, engineered screen-time metrics and a composite happiness score from 14 emotional indicators, then modelled their relationship with linear regression.</p>
+        </div>
+      </a>
+      <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" class="project-card">
+        <img src="Business.jpg" alt="BI & Data Mining Solution for a Regional Retail SME" />
+        <div class="project-card__overlay">
+          <span class="pill">Business Intelligence</span>
+          <h2>Retail BI &amp; Data Mining</h2>
+          <p>Built a data warehouse and interactive Power BI &amp; Tableau dashboards with an SQL/ETL pipeline — driving customer segmentation and sales forecasting to support inventory decisions for a regional retail SME.</p>
+        </div>
+      </a>
+      <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" class="project-card">
+        <img src="Avian%20Disease%20Severity%20Prediction.jpg" alt="Avian Disease Severity Prediction" />
+        <div class="project-card__overlay">
+          <span class="pill">Machine Learning</span>
+          <h2>Avian Disease Prediction</h2>
+          <p>Built and compared Random Forest and Gradient Boosting models with SMOTE class balancing to assess biosecurity risk and predict avian disease severity.</p>
+        </div>
+      </a>
+      <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" class="project-card">
+        <img src="Charles%20Bank%20Web%20Application%20Penetration%20Testing.jpg" alt="Charles Bank Web Application Penetration Testing" />
+        <div class="project-card__overlay">
+          <span class="pill">Cybersecurity</span>
+          <h2>Web App Penetration Testing</h2>
+          <p>Identified critical vulnerabilities — SQL Injection, XSS, IDOR and CSRF — on a banking web app using Burp Suite and the OWASP Top 10, and documented remediation recommendations.</p>
+        </div>
+      </a>
+      <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" class="project-card">
+        <img src="Pink%20cackatoo.jpg" alt="Bioacoustic Analysis of the Pink Cockatoo" />
+        <div class="project-card__overlay">
+          <span class="pill">AI Research — IT Thesis</span>
+          <h2>Bioacoustics of the Pink Cockatoo</h2>
+          <p>End-to-end AI pipeline — spectrogram generation, CNN/CRNN modelling and GIS mapping on 698 samples — analysing regional vocal dialects of the Pink Cockatoo across Northern Australia, linked to IBRA bioregions for phylogeographic insight.</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="container center reveal">
+      <a href="#projects" class="btn btn--outline">Browse All Projects</a>
+    </div>
+  </section>
+
+  <!-- ======= EDUCATION ======= -->
+  <section class="education section" id="education">
+    <div class="container">
+      <h2 class="section-title reveal">Education</h2>
+      <p class="section-lead reveal">My academic foundation in computer science and data science — the groundwork behind every project.</p>
+
+      <div class="edu__grid">
+        <article class="edu-card reveal">
+          <span class="edu-card__year">2024 – Present</span>
+          <h3>Master of Data Science</h3>
+          <p>Charles Darwin University</p>
+        </article>
+        <article class="edu-card reveal">
+          <span class="edu-card__year">2020 – 2023</span>
+          <h3>B.Sc Computer Science</h3>
+          <p>Sri Krishna College of Arts and Science</p>
+        </article>
+      </div>
+
+      <h3 class="edu__subhead reveal">Interpersonal Skills</h3>
+      <div class="bento reveal">
+        <div class="bento__tile">
+          <span class="bento__num">01</span>
+          <h4>Communication</h4>
+        </div>
+        <div class="bento__tile">
+          <span class="bento__num">02</span>
+          <h4>Problem-solving</h4>
+        </div>
+        <div class="bento__tile">
+          <span class="bento__num">03</span>
+          <h4>Public Speaking</h4>
+        </div>
+        <div class="bento__tile">
+          <span class="bento__num">04</span>
+          <h4>Adaptability</h4>
+        </div>
+        <div class="bento__tile">
+          <span class="bento__num">05</span>
+          <h4>Critical Thinking</h4>
+        </div>
+        <div class="bento__tile">
+          <span class="bento__num">06</span>
+          <h4>Team Collaboration</h4>
+        </div>
+        <div class="bento__tile">
+          <span class="bento__num">07</span>
+          <h4>Leadership</h4>
+        </div>
+        <div class="bento__tile">
+          <span class="bento__num">08</span>
+          <h4>Time Management</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="faq section">
+    <div class="container faq__grid">
+      <div class="faq__intro">
+        <h2 class="section-title reveal">Frequently Asked Questions</h2>
+        <p class="section-lead reveal">Here are answers to some of the most common questions I receive about my data science work. If you don't see your question here, feel free to reach out — I'm happy to help!</p>
+      </div>
+
+      <div class="accordion accordion--faq reveal" data-accordion>
+        <div class="accordion__item is-open">
+          <button class="accordion__head">
+            <h4>1. What services do you offer?</h4>
+            <span class="accordion__icon" aria-hidden="true"></span>
+          </button>
+          <div class="accordion__body">
+            <p>I work across machine learning, data analysis, data visualization and database engineering — from cleaning raw data to building, evaluating and presenting models.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__head">
+            <h4>2. How does your work process look?</h4>
+            <span class="accordion__icon" aria-hidden="true"></span>
+          </button>
+          <div class="accordion__body">
+            <p>We start with a discovery call to understand your goals, then I move through data exploration, modelling, evaluation and delivery — with feedback checkpoints at every stage.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__head">
+            <h4>3. How long does a project usually take?</h4>
+            <span class="accordion__icon" aria-hidden="true"></span>
+          </button>
+          <div class="accordion__body">
+            <p>Most projects take 2–6 weeks depending on scope. A landing page may take a week, while a full brand identity or product design can take a month or more.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__head">
+            <h4>4. What do I need to provide before starting a project?</h4>
+            <span class="accordion__icon" aria-hidden="true"></span>
+          </button>
+          <div class="accordion__body">
+            <p>A short brief about your goals, access to the relevant data, and any constraints or expectations. I'll guide you through everything else.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__head">
+            <h4>5. Do you offer revisions?</h4>
+            <span class="accordion__icon" aria-hidden="true"></span>
+          </button>
+          <div class="accordion__body">
+            <p>Yes — every project includes revision rounds so we can refine the design until it feels right for you.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__head">
+            <h4>6. How do I get started?</h4>
+            <span class="accordion__icon" aria-hidden="true"></span>
+          </button>
+          <div class="accordion__body">
+            <p>Simply reach out through the contact form below or send me an email — I'll get back to you within 24 hours to discuss your project.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section class="contact section" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__media reveal">
+        <img src="work-together.jpg" alt="Daniel — let's work together" />
+        <div class="contact__hi" aria-hidden="true">Hi</div>
+      </div>
+
+      <div class="contact__content">
+        <h2 class="section-title reveal">Let's Work Together</h2>
+        <p class="section-lead reveal">Let's build something impactful together — whether it's your brand, your website, or your next big idea.</p>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="johnsmith@gmail.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="service">Service Needed ?</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select...</option>
+              <option>Machine Learning</option>
+              <option>Data Analysis</option>
+              <option>Data Visualization</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">What Can I Help You...</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hello, I'd like to enquire about..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--outline">Submit</button>
+          <p class="contact-form__status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="footer__label">Email :</p>
+        <a href="mailto:danny2250197@gmail.com" class="footer__big">danny2250197@gmail.com</a>
+      </div>
+      <div>
+        <p class="footer__label">Call Today :</p>
+        <a href="tel:+61416341513" class="footer__big">+61 416 341 513</a>
+      </div>
+      <div>
+        <p class="footer__label">Social :</p>
+        <div class="socials socials--footer">
+          <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.2h3.7l-8.1 9.3L24 22.8h-7.5l-5.9-7.7-6.7 7.7H.2l8.7-9.9L0 1.2h7.7l5.3 7 6-7zm-1.3 19.4h2L6.6 3.3h-2.2l13.2 17.3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.9.2 2.3.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.3.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.9-.4 2.3-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.3.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.9-.2-2.3-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.9.4-2.3.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.2-3.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+          </a>
+          <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.11.82-.26.82-.577 0-.285-.01-1.04-.016-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.082-.73.082-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23.957-.266 1.983-.4 3.003-.404 1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.24 2.873.118 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.804 5.625-5.476 5.92.43.372.814 1.103.814 2.222 0 1.606-.015 2.898-.015 3.293 0 .32.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© Copyright 2026. All Rights Reserved by Daniel Thomas</p>
+      <p>Created by <a href="https://github.com/Danielthomaspaulsuresh" target="_blank" rel="noopener">Daniel Thomas</a></p>
+    </div>
+  </footer>
+
+  <!-- ======= THEME TOGGLE ======= -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+    <span class="theme-toggle__thumb"></span>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
