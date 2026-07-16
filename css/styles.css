@@ -1167,6 +1167,11 @@ html.dark .theme-toggle__thumb { transform: translateX(20px); }
 @media (max-width: 1024px) {
   .section { padding: 80px 0; }
 
+  /* travel effect is off below 1025px — keep only the hero photo, drop the
+     services/about landing slots so the portrait isn't repeated three times */
+  .services__media,
+  .about__media { display: none; }
+
   .services__grid,
   .about__grid,
   .faq__grid,
