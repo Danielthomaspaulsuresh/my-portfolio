@@ -563,6 +563,12 @@ html.travel-on .services__slot-fallback { visibility: hidden; }
   overflow: hidden;
   margin-bottom: 40px;
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+  /* Promote each sticky card to its own compositor layer so the blurred
+     shadow + large image rasterize once and are composited during scroll,
+     instead of repainting every frame (fixes stutter through this section). */
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
 }
 
 .project-card img {
