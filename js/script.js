@@ -6,9 +6,7 @@
 const themeToggle = document.getElementById('themeToggle');
 const rootEl = document.documentElement;
 
-if (localStorage.getItem('theme') === 'dark') {
-  rootEl.classList.add('dark');
-}
+// the `dark` class is set by the inline head script before first paint
 
 themeToggle.addEventListener('click', () => {
   rootEl.classList.toggle('dark');
